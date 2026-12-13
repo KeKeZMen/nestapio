@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://taskfile.dev/schema.json
+
+version: '3'
+
+tasks:
+  start:
+    cmds:
+      - docker compose -f docker-compose.local.yml -f .devcontainer/docker-compose.yml up -d
+
+  start:rebuild:
+    cmds:
+      - docker compose -f docker-compose.local.yml -f .devcontainer/docker-compose.yml up -d --build
+
+  stop:
+    cmds:
+      - docker compose -f docker-compose.local.yml -f .devcontainer/docker-compose.yml down

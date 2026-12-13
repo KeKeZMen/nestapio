@@ -1,6 +1,13 @@
 # compiled output
 /dist
 /node_modules
+
+# Yarn
+.pnp.*
+.yarn/install-state.gz
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
 /build
 
 # Logs
